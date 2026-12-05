@@ -42,4 +42,14 @@ Forward Converter 100V to 5V 10A
 ```
 :::
 
+:::{grid-item-card}
+:link: Buck_12V_to_5V/buck_12V_to_5V
+
+A Buck Converter, Running Live
+^^^
+```{image} images/buck_12v_to_5v.jpg
+:height: 200
+```
+:::
+
 ::::

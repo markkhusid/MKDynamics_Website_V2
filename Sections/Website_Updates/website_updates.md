@@ -1,6 +1,9 @@
 # Website Updates
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
+## 12/05/2026
+- Electronics: twelve BetterSPICE example circuits now play in the browser viewer. The 12 V to 5 V buck sits with the other power supplies. The other eleven are under Live circuits. Each frame loads `https://bspicesim.com/view/` with the example file. The site does not host the simulator.
+
 ## 11/27/2026
 - Finite element analysis: a notebook integrates transient heat conduction for one 2512 chip on an FR4 coupon at 0.1 W. The chip is the KiCad solid `R_2512_6332Metric.step`. Each trace is 20 mil wide and 1 inch long. The run covers 585 s. On this coupon the hottest node reaches 56.53 °C, and the page includes a movie of that rise.
 

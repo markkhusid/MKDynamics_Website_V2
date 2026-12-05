@@ -5,6 +5,16 @@ In this section, we will discussing and experimenting with various electronics p
 ::::{grid} 2 2 2 2
 
 :::{grid-item-card}
+:link: Live_Circuits/live_circuits
+
+Live Circuits
+^^^
+```{image} Live_Circuits/images/buck-12v-to-5v.jpg
+:height: 200
+```
+:::
+
+:::{grid-item-card}
 :link: Analog_and_Digital/analog_and_digital
 
 Analog/Digital Designs and Projects

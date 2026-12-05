@@ -8,6 +8,9 @@ project:
     - FORD.md
     - README.md
     - ford.md
+    - docs/betterspice-integration.md
+  plugins:
+    - plugins/betterspice.mjs
   github: markkhusid/MKDynamics_Website_V2
   settings:
     # Suppress matplotlib Text(...) artist reprs in notebook outputs
@@ -844,7 +847,22 @@ project:
                         - file: >-
                             Sections/Electronics/Power_Electronics/Power_Supplies/Buck_50V_to_12V_5A/inductor_core_calculations.md
                     - file: >-
+                        Sections/Electronics/Power_Electronics/Power_Supplies/Buck_12V_to_5V/buck_12V_to_5V.md
+                    - file: >-
                         Sections/Electronics/Power_Electronics/Hacking_the_TL494_LTSpice_Model/hacking_the_TL494_LTSpice_model.md
+            - file: Sections/Electronics/Live_Circuits/live_circuits.md
+              children:
+                - file: Sections/Electronics/Live_Circuits/rc_low_pass.md
+                - file: Sections/Electronics/Live_Circuits/astable_555.md
+                - file: Sections/Electronics/Live_Circuits/common_emitter.md
+                - file: Sections/Electronics/Live_Circuits/inverting_amplifier.md
+                - file: Sections/Electronics/Live_Circuits/bridge_rectifier.md
+                - file: Sections/Electronics/Live_Circuits/wien_bridge.md
+                - file: Sections/Electronics/Live_Circuits/mcu_blink.md
+                - file: Sections/Electronics/Live_Circuits/led_chaser.md
+                - file: Sections/Electronics/Live_Circuits/class_ab.md
+                - file: Sections/Electronics/Live_Circuits/h_bridge.md
+                - file: Sections/Electronics/Live_Circuits/joule_thief.md
             - file: >-
                 Sections/Electronics/Solar_Power_Projects/solar_power_projects__HEAD__.md
               children:

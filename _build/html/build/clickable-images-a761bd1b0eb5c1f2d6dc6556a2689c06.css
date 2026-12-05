@@ -65,3 +65,21 @@ figure.no-caption > figcaption,
 #mk-lightbox-close:hover {
   opacity: 1;
 }
+
+/* BetterSPICE viewer. The book theme's iframe is a 60% aspect-ratio box and
+   does not take a pixel height. These rules pin that box to 560px, full
+   column width. See docs/betterspice-integration.md. */
+.betterspice-embed {
+  width: 100%;
+}
+.betterspice-embed > .relative.inline-block {
+  width: 100% !important;
+  max-width: 100%;
+  height: 560px;
+  padding-bottom: 0 !important;
+  background: #111;
+  border: 1px solid #444;
+  border-radius: 4px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
