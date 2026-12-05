@@ -8,6 +8,9 @@ project:
     - FORD.md
     - README.md
     - ford.md
+    - docs/betterspice-integration.md
+  plugins:
+    - plugins/betterspice.mjs
   github: markkhusid/MKDynamics_Website_V2
   settings:
     # Suppress matplotlib Text(...) artist reprs in notebook outputs
@@ -843,6 +846,8 @@ project:
                       children:
                         - file: >-
                             Sections/Electronics/Power_Electronics/Power_Supplies/Buck_50V_to_12V_5A/inductor_core_calculations.md
+                    - file: >-
+                        Sections/Electronics/Power_Electronics/Power_Supplies/Buck_12V_to_5V/buck_12V_to_5V.md
                     - file: >-
                         Sections/Electronics/Power_Electronics/Hacking_the_TL494_LTSpice_Model/hacking_the_TL494_LTSpice_model.md
             - file: >-

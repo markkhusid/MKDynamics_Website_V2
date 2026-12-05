@@ -42,4 +42,12 @@ Forward Converter 100V to 5V 10A
 ```
 :::
 
+:::{grid-item-card}
+:link: Buck_12V_to_5V/buck_12V_to_5V
+
+A Buck Converter, Running Live
+^^^
+A 12 V to 5 V teaching buck (100 µH, 100 µF, 10 Ω, 50 kHz) with a step-by-step look at the switch, the inductor current, and the output ripple. The BetterSPICE frame is a placeholder until a share link is pasted in.
+:::
+
 ::::
