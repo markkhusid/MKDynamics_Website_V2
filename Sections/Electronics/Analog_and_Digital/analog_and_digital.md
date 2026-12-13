@@ -21,7 +21,7 @@ Variable Frequency Oscillator Using Direct Digital Synthesis
 
 OPA365 Figure 8-6 Sallen–Key Low-Pass Filter
 ^^^
-```{image} OPA365_Fig86/images/fig86_schematic.png
+```{image} images/fig86_schematic.png
 :height: 200
 ```
 :::
@@ -31,7 +31,7 @@ OPA365 Figure 8-6 Sallen–Key Low-Pass Filter
 
 OPA365 Figure 8-5 Multiple-Feedback Low-Pass Filter
 ^^^
-```{image} OPA365_Fig85/images/fig85_schematic.png
+```{image} images/fig85_ltspice.png
 :height: 200
 ```
 :::

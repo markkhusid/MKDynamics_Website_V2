@@ -1,6 +1,9 @@
 # Website Updates
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
+## 12/13/2026
+- Electronics, Analog/Digital Designs: the OPA365 Figure 8-5 page now opens on two cards. The LTspice card describes the multiple-feedback filter on sheet `Figure_8_5_MFB_500kHz_ac.asc` and links the eight analyses. The KiCad card describes the schematic, the 42 mm by 28 mm layout, and the 3D view. The Analog/Digital card uses the LTspice drawing.
+
 ## 12/05/2026
 - Electronics: twelve BetterSPICE example circuits now play in the browser viewer. The 12 V to 5 V buck sits with the other power supplies. The other eleven are under Live circuits. Each frame loads `https://bspicesim.com/view/` with the example file. The site does not host the simulator.
 
