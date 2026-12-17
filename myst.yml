@@ -991,6 +991,27 @@ project:
               children:
                 - file: Sections/MSE_Projects/EEE571_Power_System_Transients/Project/EEE571_Power_System_Transients_Project.ipynb
                 - file: Sections/MSE_Projects/EEE571_Power_System_Transients/Extra_Credit/EEE571_extra_credit.ipynb
+            - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/EEE572_advanced_power_electronics__HEAD__.md
+              children:
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/EEE572_Course_Project_Report.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/01_requirements.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/02_specification.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/03_topology.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/04_magnetics.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/05_steady_state.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/06_devices.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/07_losses.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/08_output_capacitor.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/09_optoisolator.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/10_simulation_sync.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/11_average_and_small_signal_models.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/12_simulation_diode.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/13_conclusion.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/14_converter_block.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/15_current_share.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/16_datasheet_values.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/17_LT8311_timing_calcs.ipynb
+                - file: Sections/MSE_Projects/EEE572_Advanced_Power_Electronics/18_k_factor_controller.ipynb
             - file: Sections/MSE_Projects/EEE591_Computer_Controlled_Systems/EEE591_computer_controlled_systems__HEAD__.md
               children:
                 - file: Sections/MSE_Projects/EEE591_Computer_Controlled_Systems/Labs/Lab_3/EEE591_lab_3.ipynb

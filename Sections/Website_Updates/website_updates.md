@@ -1,6 +1,9 @@
 # Website Updates
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
+## 12/16/2026
+- Master of Science in Engineering: EEE572 Advanced Power Electronics joins the section. The study is an isolated forward converter, about 100 V to 12 V at up to 20 A. It compares diode rectification with synchronous rectification, then covers magnetics, device stress, loss, the output capacitor, the optoisolator, PLECS simulations, average and small-signal models, current sharing, datasheet values, LT8311 timing, and a k-factor Type II controller.
+
 ## 12/13/2026
 - Electronics, Analog/Digital Designs: the OPA365 Figure 8-5 page now opens on two cards. The LTspice card describes the multiple-feedback filter on sheet `Figure_8_5_MFB_500kHz_ac.asc` and links the eight analyses. The KiCad card describes the schematic, the 42 mm by 28 mm layout, and the 3D view. The Analog/Digital card uses the LTspice drawing.
 

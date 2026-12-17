@@ -17,6 +17,17 @@ EEE571 Power System Transients
 :::
 
 :::{grid-item-card}
+:link: EEE572_Advanced_Power_Electronics/EEE572_advanced_power_electronics__HEAD__.md
+
+EEE572 Advanced Power Electronics
+^^^
+```{image} images/EEE572_splash.png
+:height: 200
+:align: center
+```
+:::
+
+:::{grid-item-card}
 :link: EEE591_Computer_Controlled_Systems/EEE591_computer_controlled_systems__HEAD__.md
 
 EEE591 Computer Control Systems
