@@ -1,0 +1,25 @@
+{
+ "board": "C:\\Users\\markk\\Documents\\Engineering\\Electrical_Engineering_Projects\\KiTherm_20A_SMD_Diode\\diode_20a.kicad_pcb",
+ "parts": {
+  "D1": {
+   "w": 15.0,
+   "h": 10.0,
+   "cx": -1.875,
+   "cy": 0.0,
+   "t": 4.42,
+   "source": "3D model: TO-263-2.step"
+  }
+ },
+ "summary": "1 parts sized from 3D models, 0 not found, 0 without a model (0 s)",
+ "hints": [],
+ "vars": {
+  "KICAD5_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KICAD6_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KICAD7_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KICAD8_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KICAD9_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KICAD10_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KICAD11_3DMODEL_DIR": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels",
+  "KISYS3DMOD": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels"
+ }
+}

@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "board": "diode_20a.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "still_air_5A",
+  "materials": {
+    "copper_k": 398.0,
+    "dielectric_k": {
+      "dielectric 1": 0.3
+    },
+    "via_plating": 0.025,
+    "via_fill_k": 0.0,
+    "pth_fill_k": 58.0,
+    "finish": "hasl",
+    "mask_k": 0.25
+  },
+  "geometry": {
+    "copper_source": "kicad",
+    "nets": {
+      "mode": "all"
+    },
+    "include_tracks": true,
+    "include_zones": true,
+    "include_vias": true,
+    "custom_pads": true,
+    "region": null,
+    "solder_mask": "board",
+    "layer_thickness": {
+      "F.Cu": 0.07,
+      "B.Cu": 0.07
+    }
+  },
+  "body_outline": "fab",
+  "sources": [
+    {
+      "ref": "D1",
+      "power": 1.4,
+      "preset": "exposed_pad",
+      "contact": "pads",
+      "body": {
+        "w": 15.0,
+        "h": 10.0,
+        "cx": -1.875,
+        "cy": 0.0,
+        "t": 4.42,
+        "k": 30.0
+      },
+      "attach": {
+        "t": 0.05,
+        "k": 58.0
+      },
+      "body_model": {
+        "enabled": true,
+        "file": "",
+        "split": {},
+        "key": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels\\Package_TO_SOT_SMD.3dshapes\\TO-263-2.step|1790506636000000000|110799",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TO-263-2.step",
+        "solids": [
+          {
+            "id": "s1",
+            "name": "a3dd6ad7-9c39-11ed-93f0-dde97e994e83_part",
+            "rgb": [
+              38,
+              37,
+              37
+            ],
+            "volume_mm3": 382.781,
+            "role": "source",
+            "material": "IC package body (effective)",
+            "k": 20.0,
+            "power": 1.4
+          },
+          {
+            "id": "s2",
+            "name": "a3dd6ad8-9c39-11ed-93f0-dde97e994e83_part",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 78.6765,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260.0,
+            "power": 0
+          },
+          {
+            "id": "s3",
+            "name": "a3dd6ad9-9c39-11ed-93f0-dde97e994e83_part",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 3.6054,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260.0,
+            "power": 0
+          },
+          {
+            "id": "s4",
+            "name": "a3dd6ad9-9c39-11ed-93f0-dde97e994e83_part",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 0.692,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260.0,
+            "power": 0
+          },
+          {
+            "id": "s5",
+            "name": "a3dd6ad9-9c39-11ed-93f0-dde97e994e83_part",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 3.6054,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260.0,
+            "power": 0
+          }
+        ]
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "name": "Up-facing: board, laminate",
+      "type": "convection",
+      "h": 16.09,
+      "T": 25.0,
+      "emissivity": 0.9,
+      "surfaces": [
+        "top_bare",
+        "sources_top",
+        "sources_sides"
+      ]
+    },
+    {
+      "name": "Up-facing: copper",
+      "type": "convection",
+      "h": 16.09,
+      "T": 25.0,
+      "emissivity": 0.9,
+      "surfaces": [
+        "top_cu"
+      ]
+    },
+    {
+      "name": "Down-facing: laminate",
+      "type": "convection",
+      "h": 8.05,
+      "T": 25.0,
+      "emissivity": 0.9,
+      "surfaces": [
+        "bottom_bare"
+      ]
+    },
+    {
+      "name": "Down-facing: copper",
+      "type": "convection",
+      "h": 8.05,
+      "T": 25.0,
+      "emissivity": 0.9,
+      "surfaces": [
+        "bottom_cu"
+      ]
+    },
+    {
+      "name": "Edges",
+      "type": "convection",
+      "h": 16.09,
+      "T": 25.0,
+      "emissivity": 0.9,
+      "surfaces": [
+        "edges"
+      ]
+    }
+  ],
+  "ambient_C": 25.0,
+  "solver": {
+    "linear_tolerance": "auto"
+  },
+  "mesh": {
+    "fine": 0.1,
+    "copper": 0.5,
+    "max": 2.1,
+    "copper_far": 0.53,
+    "grade_mm": [
+      3.0,
+      15.0
+    ],
+    "per_part": true
+  }
+}

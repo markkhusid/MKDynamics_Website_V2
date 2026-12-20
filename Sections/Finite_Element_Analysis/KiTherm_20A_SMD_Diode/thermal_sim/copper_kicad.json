@@ -1,0 +1,1 @@
+{"key": "d700fc8ac73cf0e4", "version": "10.0.8", "flags": ["--no-board-body", "--no-components", "--include-pads", "--include-inner-copper", "--fuse-shapes", "--fill-all-vias", "--no-extra-pad-thickness", "--include-tracks", "--include-zones"], "board": "C:\\Users\\markk\\Documents\\Engineering\\Electrical_Engineering_Projects\\KiTherm_20A_SMD_Diode\\diode_20a.kicad_pcb"}

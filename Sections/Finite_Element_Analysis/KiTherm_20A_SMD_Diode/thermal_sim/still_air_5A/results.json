@@ -1,0 +1,304 @@
+{
+ "case": "still_air_5A",
+ "T_ref_C": 25.0,
+ "T_max_C": 48.2452753,
+ "T_min_C": 37.78301150000004,
+ "problems": [],
+ "power_in_W": 1.4,
+ "heat_out_W": 1.39999950306941,
+ "fixed_loads_W": null,
+ "energy_error_pct": -3.549504214360257e-05,
+ "engine": "own",
+ "own_backend": "gpu",
+ "energy_from": "boundary law",
+ "energy_error_grad_pct": -3.549504214360257e-05,
+ "notes": [],
+ "adapt": null,
+ "left_out": [],
+ "sources": [
+  {
+   "ref": "D1",
+   "power_W": 1.4,
+   "T_max_C": 48.2452753,
+   "T_mean_C": 47.42765804372078,
+   "rise_K": 23.245275300000003,
+   "rth_K_per_W": 16.603768071428576,
+   "solids": [
+    {
+     "name": "a3dd6ad7-9c39-11ed-93f0-dde97e994e83_part",
+     "id": "s1",
+     "role": "source",
+     "power_W": 1.4,
+     "k": 20.0,
+     "T_max_C": 48.2452753,
+     "T_mean_C": 47.62204216129369,
+     "T_min_C": 46.0707845
+    },
+    {
+     "name": "a3dd6ad9-9c39-11ed-93f0-dde97e994e83_part",
+     "id": "s5",
+     "role": "conductor",
+     "power_W": 0.0,
+     "k": 260.0,
+     "T_max_C": 47.777156400000024,
+     "T_mean_C": 47.04761150516564,
+     "T_min_C": 46.55963760000003
+    },
+    {
+     "name": "a3dd6ad9-9c39-11ed-93f0-dde97e994e83_part",
+     "id": "s4",
+     "role": "conductor",
+     "power_W": 0.0,
+     "k": 260.0,
+     "T_max_C": 48.008583000000044,
+     "T_mean_C": 47.97138941861889,
+     "T_min_C": 47.94735880000002
+    },
+    {
+     "name": "a3dd6ad9-9c39-11ed-93f0-dde97e994e83_part",
+     "id": "s3",
+     "role": "conductor",
+     "power_W": 0.0,
+     "k": 260.0,
+     "T_max_C": 46.63537170000001,
+     "T_mean_C": 44.19207013004529,
+     "T_min_C": 42.34161310000002
+    },
+    {
+     "name": "a3dd6ad8-9c39-11ed-93f0-dde97e994e83_part",
+     "id": "s2",
+     "role": "conductor",
+     "power_W": 0.0,
+     "k": 260.0,
+     "T_max_C": 47.27968440000001,
+     "T_mean_C": 46.80427376645725,
+     "T_min_C": 45.935607800000014
+    }
+   ]
+  }
+ ],
+ "boundaries": [
+  {
+   "name": "Up-facing: board, laminate",
+   "type": "convection",
+   "groups": [
+    "top_bare_open",
+    "src_D1_top",
+    "src_D1_sides",
+    "top_bare"
+   ],
+   "heat_out_W": 0.2399329539778488,
+   "parts": {
+    "exposed": 0.18806107029497585,
+    "masked": 0.05187188368287297
+   },
+   "conv_W": 0.17471184091030514,
+   "rad_W": 0.06522111306754368,
+   "h_mode": "fixed"
+  },
+  {
+   "name": "Up-facing: copper",
+   "type": "convection",
+   "groups": [
+    "top_cu"
+   ],
+   "heat_out_W": 0.6199745682958255,
+   "parts": {
+    "masked": 0.6199745682958255
+   },
+   "conv_W": 0.454125969093763,
+   "rad_W": 0.16584859920206238,
+   "h_mode": "fixed"
+  },
+  {
+   "name": "Down-facing: laminate",
+   "type": "convection",
+   "groups": [
+    "bottom_bare"
+   ],
+   "heat_out_W": 0.02118058459909053,
+   "parts": {
+    "masked": 0.02118058459909053
+   },
+   "conv_W": 0.012276356714354945,
+   "rad_W": 0.00890422788473558,
+   "h_mode": "fixed"
+  },
+  {
+   "name": "Down-facing: copper",
+   "type": "convection",
+   "groups": [
+    "bottom_cu"
+   ],
+   "heat_out_W": 0.4314740966502229,
+   "parts": {
+    "masked": 0.4314740966502229
+   },
+   "conv_W": 0.2494343424419255,
+   "rad_W": 0.18203975420829743,
+   "h_mode": "fixed"
+  },
+  {
+   "name": "Edges",
+   "type": "convection",
+   "groups": [
+    "edges"
+   ],
+   "heat_out_W": 0.0874372995464222,
+   "parts": {
+    "all": 0.0874372995464222
+   },
+   "conv_W": 0.06421435086168101,
+   "rad_W": 0.02322294868474119,
+   "h_mode": "fixed"
+  }
+ ],
+ "surfaces": {
+  "bottom_bare": {
+   "conv_W": 0.012276356714354945,
+   "rad_W": 0.00890422788473558,
+   "h_W_m2K": 8.04481913647611,
+   "emissivity": 0.9,
+   "heat_out_W": 0.02118058459909053,
+   "area_mm2": 101.41091019213621,
+   "T_max_C": 41.49723,
+   "T_mean_C": 40.047644894297456
+  },
+  "bottom_cu": {
+   "conv_W": 0.2494343424419255,
+   "rad_W": 0.18203975420829743,
+   "h_W_m2K": 8.04481913647611,
+   "emissivity": 0.9,
+   "heat_out_W": 0.4314740966502229,
+   "area_mm2": 1910.8939866619203,
+   "T_max_C": 45.11586590000002,
+   "T_mean_C": 41.22569727326393
+  },
+  "edges": {
+   "conv_W": 0.06421435086168101,
+   "rad_W": 0.02322294868474119,
+   "h_W_m2K": 16.09,
+   "emissivity": 0.9,
+   "heat_out_W": 0.0874372995464222,
+   "area_mm2": 275.4,
+   "T_max_C": 41.07781840000001,
+   "T_mean_C": 39.491459140212356
+  },
+  "src_D1_sides": {
+   "conv_W": 0.10258987474908673,
+   "rad_W": 0.03851908305609394,
+   "h_W_m2K": 16.09,
+   "emissivity": 0.9,
+   "heat_out_W": 0.14110895780518068,
+   "area_mm2": 289.59615480748096,
+   "T_max_C": 48.237098400000036,
+   "T_mean_C": 47.0168743742763
+  },
+  "src_D1_top": {
+   "conv_W": 0.03395735306800543,
+   "rad_W": 0.012786123574987233,
+   "h_W_m2K": 16.09,
+   "emissivity": 0.9,
+   "heat_out_W": 0.04674347664299266,
+   "area_mm2": 93.3615,
+   "T_max_C": 48.2452753,
+   "T_mean_C": 47.60528388240773
+  },
+  "top_bare": {
+   "conv_W": 0.038012807043650655,
+   "rad_W": 0.013859076639222314,
+   "h_W_m2K": 16.0693155769893,
+   "emissivity": 0.9,
+   "heat_out_W": 0.05187188368287297,
+   "area_mm2": 150.611137013902,
+   "T_max_C": 46.71458820000004,
+   "T_mean_C": 40.70635734880331
+  },
+  "top_bare_open": {
+   "conv_W": 0.0001518060495623207,
+   "rad_W": 5.6829797240193934e-05,
+   "h_W_m2K": 16.09,
+   "emissivity": 0.9,
+   "heat_out_W": 0.00020863584680251465,
+   "area_mm2": 0.43932123824416525,
+   "T_max_C": 46.64899840000004,
+   "T_mean_C": 46.47587342750332
+  },
+  "top_cu": {
+   "conv_W": 0.454125969093763,
+   "rad_W": 0.16584859920206238,
+   "h_W_m2K": 16.0693155769893,
+   "emissivity": 0.9,
+   "heat_out_W": 0.6199745682958255,
+   "area_mm2": 1756.4854739155107,
+   "T_max_C": 46.76510090000005,
+   "T_mean_C": 41.08919796554781
+  }
+ },
+ "bodies": {
+  "att_D1": {
+   "T_max_C": 47.049959,
+   "T_min_C": 41.99682800000005,
+   "k": 58.0
+  },
+  "cu_B_Cu": {
+   "T_max_C": 45.11586590000002,
+   "T_min_C": 39.25359910000003,
+   "k": 398.0
+  },
+  "cu_F_Cu": {
+   "T_max_C": 47.04233430000005,
+   "T_min_C": 39.068857800000046,
+   "k": 398.0
+  },
+  "diel_dielectric_1": {
+   "T_max_C": 47.04120690000002,
+   "T_min_C": 37.78301150000004,
+   "k": 0.3
+  },
+  "src_D1_s1": {
+   "T_max_C": 48.2452753,
+   "T_min_C": 46.0707845,
+   "k": 20.0
+  },
+  "src_D1_s2": {
+   "T_max_C": 47.27968440000001,
+   "T_min_C": 45.935607800000014,
+   "k": 260.0
+  },
+  "src_D1_s3": {
+   "T_max_C": 46.63537170000001,
+   "T_min_C": 42.34161310000002,
+   "k": 260.0
+  },
+  "src_D1_s4": {
+   "T_max_C": 48.008583000000044,
+   "T_min_C": 47.94735880000002,
+   "k": 260.0
+  },
+  "src_D1_s5": {
+   "T_max_C": 47.777156400000024,
+   "T_min_C": 46.55963760000003,
+   "k": 260.0
+  },
+  "via_1": {
+   "T_max_C": 46.998053700000014,
+   "T_min_C": 43.88153900000003,
+   "k": 121.6111111111111
+  }
+ },
+ "nodes": 51130,
+ "elements": 241602,
+ "vtu": "C:\\Users\\markk\\Documents\\Engineering\\Electrical_Engineering_Projects\\KiTherm_20A_SMD_Diode\\thermal_sim\\still_air_5A\\mesh\\case_t0001.vtu",
+ "vias": [
+  {
+   "type": "0.3",
+   "drill": 0.3,
+   "kind": "through",
+   "count": 36,
+   "pitch": 1.5,
+   "k_area": 121.6111111111111,
+   "model": "area formula"
+  }
+ ]
+}

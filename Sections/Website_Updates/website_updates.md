@@ -1,6 +1,9 @@
 # Website Updates
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
+## 12/20/2026
+- Finite element analysis: a KiTherm study of a Vishay 20TQ045S Schottky diode on a 50 mm by 40 mm, two-layer board. The diode dissipates 1.4 W in still air at 25 °C. The package reaches 48.25 °C on the baseline mesh and 48.29 °C on the fine mesh. KiTherm models the package, not the die. A hand estimate of the junction, from the tab temperature and the datasheet junction-to-case resistance, is 49.38 °C.
+
 ## 12/16/2026
 - Master of Science in Engineering: EEE572 Advanced Power Electronics joins the section. The study is an isolated forward converter, about 100 V to 12 V at up to 20 A. It compares diode rectification with synchronous rectification, then covers magnetics, device stress, loss, the output capacitor, the optoisolator, PLECS simulations, average and small-signal models, current sharing, datasheet values, LT8311 timing, and a k-factor Type II controller.
 

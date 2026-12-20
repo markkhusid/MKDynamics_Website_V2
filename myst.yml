@@ -906,6 +906,13 @@ project:
                 Sections/Finite_Element_Analysis/PCB_Trace_Current/pcb_trace_current.md
             - file: >-
                 Sections/Finite_Element_Analysis/R2512_FR4/r2512_fr4.ipynb
+            - file: >-
+                Sections/Finite_Element_Analysis/KiTherm_20A_SMD_Diode/kitherm_20a_smd_diode.md
+              children:
+                - file: >-
+                    Sections/Finite_Element_Analysis/KiTherm_20A_SMD_Diode/KiTherm_20A_SMD_Diode_thermal.ipynb
+                - file: >-
+                    Sections/Finite_Element_Analysis/KiTherm_20A_SMD_Diode/HOWTO_KiTherm_diode_thermal.md
     - title: Ham Radio
       children:
         - file: Sections/Ham_Radio/ham_radio__HEAD__.md

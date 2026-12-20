@@ -41,4 +41,14 @@ PCB trace current and Joule heating
 :align: center
 ```
 :::
+:::{grid-item-card}
+:link: KiTherm_20A_SMD_Diode/kitherm_20a_smd_diode.md
+
+20 A SMD diode thermal analysis
+^^^
+```{image} KiTherm_20A_SMD_Diode/figures/temperature_top_bottom.png
+:height: 200
+:align: center
+```
+:::
 ::::
