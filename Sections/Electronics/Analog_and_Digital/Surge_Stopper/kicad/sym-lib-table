@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "surge")(type "KiCad")(uri "${KIPRJMOD}/surge.kicad_sym")(options "")(descr "LTC4364-2 and the page-1 typical-application alternate"))
+)

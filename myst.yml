@@ -840,6 +840,41 @@ project:
                         Sections/Electronics/Analog_and_Digital/LT3010_5V_Supply/09_supply_budget.ipynb
                     - file: >-
                         Sections/Electronics/Analog_and_Digital/LT3010_5V_Supply/10_time_domain.ipynb
+                - file: >-
+                    Sections/Electronics/Analog_and_Digital/Surge_Stopper/surge_stopper.md
+                  children:
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/kicad.md
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/01_analytical_operating_point.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/02_ltspice.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/03_monte_carlo.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/04_worst_case.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/05_sensitivity.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/06_derating_soa.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/07_temperature_sweep.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/08_ngspice_vs_analytical.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/09_supply_budget.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/10_time_domain.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/11_limits_and_faults.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/12_kitherm_mosfets.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/betterspice.md
+                      children:
+                        - file: >-
+                            Sections/Electronics/Analog_and_Digital/Surge_Stopper/13_betterspice.ipynb
+                          hidden: true
             - file: >-
                 Sections/Electronics/Power_Electronics/power_electronics__HEAD__.md
               children:

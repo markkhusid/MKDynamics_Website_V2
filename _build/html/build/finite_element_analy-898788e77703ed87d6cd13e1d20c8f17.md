@@ -51,4 +51,14 @@ PCB trace current and Joule heating
 :align: center
 ```
 :::
+:::{grid-item-card}
+:link: ../Electronics/Analog_and_Digital/Surge_Stopper/12_kitherm_mosfets
+
+LTC4364-2 MOSFETs, 12 V conduction
+^^^
+```{image} ../Electronics/Analog_and_Digital/Surge_Stopper/images/12_kitherm_baseline_top.png
+:height: 200
+:align: center
+```
+:::
 ::::

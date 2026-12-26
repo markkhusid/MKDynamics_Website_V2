@@ -4,7 +4,7 @@ Created with Grok Build
 
 These pages play circuits in the [BetterSPICE](https://bspicesim.com/) browser viewer. Wires take a color from their voltage, current moves along the wires, and the scope draws the waveforms. Each frame loads an example that ships with BetterSPICE. This site does not host the simulator.
 
-The twelfth circuit, a 12 V to 5 V buck, is written up with the other supplies: [A Buck Converter, Running Live](../Power_Electronics/Power_Supplies/Buck_12V_to_5V/buck_12V_to_5V).
+The twelfth circuit, a 12 V to 5 V buck, is written up with the other supplies: [A Buck Converter, Running Live](../Power_Electronics/Power_Supplies/Buck_12V_to_5V/buck_12V_to_5V). The LTC4364-2 surge stopper plays in the same viewer: [LTC4364-2 surge stopper, running live](../Analog_and_Digital/Surge_Stopper/betterspice).
 
 Space runs or pauses. The period key steps one timestep. Click a part to change a value. **Revert edits** reloads the original example. Edits in the frame are not saved. If a frame is empty, the **Open in BetterSPICE** link under it opens the same circuit in its own tab. The viewer is licensed [AGPL v3 with the Commons Clause](https://bspicesim.com/license). The stills on these cards are the pictures BetterSPICE publishes for the same examples.
 
