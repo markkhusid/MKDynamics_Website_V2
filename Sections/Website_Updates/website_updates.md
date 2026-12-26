@@ -2,7 +2,8 @@
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
 ## 12/26/2026
-- Electronics, Analog/Digital Designs: an LTC4364-2 surge stopper, 12 V pass-through into 4 Ω and a 92 V surge. The board is 70 mm by 50 mm, four layers, 1.6 mm thick. R9 at 92 V is 0.34 W against a 0.125 W derated limit (FAIL). The 4 Ω fault time is 54 ms, so HGATE turns off before the 150 ms pulse ends (FAIL). Q1 P²t has no FDB33N25 SOA number (GAP). KiTherm in still air at 25 °C puts the Q1 package at 41.4 °C and the Q2 package at 42.3 °C, and the 12 V junction estimates pass. That screen is not a hardware qualification.
+- Electronics, Analog/Digital Designs: an LTC4364-2 surge stopper, 12 V pass-through into 4 Ω and a 92 V surge. The board is 70 mm by 50 mm, four layers, 1.6 mm thick. R9 at 92 V is 0.34 W against a 0.125 W derated limit (FAIL). The 4 Ω fault time is 54 ms, so HGATE turns off before the 150 ms pulse ends (FAIL). Q1 P²t has no FDB33N25 SOA number (GAP). KiTherm in still air at 25 °C puts the Q1 package at 43.5 °C and the Q2 package at 35.2 °C on the baseline mesh, and at 43.6 °C and 35.2 °C on the fine mesh. The 12 V junction estimates pass. That screen is not a hardware qualification.
+- The same study now draws each copper layer, plays the saved routing steps, and puts the temperature map on the same axes as the layout.
 
 ## 12/20/2026
 - Finite element analysis: a KiTherm study of a Vishay 20TQ045S Schottky diode on a 50 mm by 40 mm, two-layer board. The diode dissipates 1.4 W in still air at 25 °C. The package reaches 48.25 °C on the baseline mesh and 48.29 °C on the fine mesh. KiTherm models the package, not the die. A hand estimate of the junction, from the tab temperature and the datasheet junction-to-case resistance, is 49.38 °C.

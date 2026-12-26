@@ -868,12 +868,16 @@ project:
                     - file: >-
                         Sections/Electronics/Analog_and_Digital/Surge_Stopper/11_limits_and_faults.ipynb
                     - file: >-
-                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/12_kitherm_mosfets.ipynb
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/12_kicad_pcb.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/13_backplane_routing.ipynb
+                    - file: >-
+                        Sections/Electronics/Analog_and_Digital/Surge_Stopper/14_kitherm_mosfets.ipynb
                     - file: >-
                         Sections/Electronics/Analog_and_Digital/Surge_Stopper/betterspice.md
                       children:
                         - file: >-
-                            Sections/Electronics/Analog_and_Digital/Surge_Stopper/13_betterspice.ipynb
+                            Sections/Electronics/Analog_and_Digital/Surge_Stopper/15_betterspice.ipynb
                           hidden: true
             - file: >-
                 Sections/Electronics/Power_Electronics/power_electronics__HEAD__.md

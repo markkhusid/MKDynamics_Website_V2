@@ -14,7 +14,7 @@ The Python package the notebooks import is `surge_stopper_design/` in this folde
 | 92 V, 4 Ω | Current limit. 5.00 A, VOUT 20.0 V, Q1 about 359 W, fault at 54 ms |
 | 92 V, 0.5 A | Voltage clamp at 26.8 V. Comparison with the datasheet front-page load, not the shipped load |
 | Sense | R3 = 10 mΩ. The 12 V drop stays under the 45 mV minimum trip |
-| KiTherm, still air, 25 °C | Q1 package 41.4 °C, Q2 package 42.3 °C. Junction estimate is tab temperature plus datasheet RθJC |
+| KiTherm, still air, 25 °C | Baseline mesh: Q1 package 43.5 °C, Q2 package 35.2 °C. Fine mesh: Q1 43.6 °C, Q2 35.2 °C. Junction is the tab temperature plus datasheet RθJC |
 
 R9 at 92 V is 0.34 W against a 0.125 W derated limit (FAIL). The 4 Ω fault time is 54 ms, so HGATE turns off before the 150 ms pulse ends (FAIL). Q1 P²t has no FDB33N25 SOA number (GAP). The 12 V KiTherm junctions pass. This screen is not a hardware qualification.
 
@@ -145,11 +145,31 @@ Power path from VIN through Q1, Q2, and the sense resistor to the load.
 :::
 
 :::{grid-item-card}
-:link: 12_kitherm_mosfets
+:link: 12_kicad_pcb
 
-12 — KiTherm, Q1 and Q2
+12 — KiCad board, layer by layer
 ^^^
-```{image} images/12_kitherm_baseline_top.png
+```{image} images/12_layer_top.png
+:height: 200
+```
+:::
+
+:::{grid-item-card}
+:link: 13_backplane_routing
+
+13 — Backplane placement and routing
+^^^
+```{image} images/13_backplane_routing.gif
+:height: 200
+```
+:::
+
+:::{grid-item-card}
+:link: 14_kitherm_mosfets
+
+14 — KiTherm, Q1 and Q2
+^^^
+```{image} images/14_thermal_top.png
 :height: 200
 ```
 :::

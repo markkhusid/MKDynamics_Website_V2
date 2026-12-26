@@ -17,7 +17,7 @@ Space runs or pauses. The period key steps one timestep. Click a part to change 
 The 12 V pass and the 92 V surge, with current moving on the wires and the scope on OUT. The box is the behavioral stand-in, not the encrypted LTC4364 macromodel.
 ```
 
-The saved writeup of this sheet is [BetterSPICE of the hand-drawn sheet](13_betterspice).
+The saved writeup of this sheet is [BetterSPICE of the hand-drawn sheet](15_betterspice).
 
 ```{figure} images/13_betterspice_scope.png
 :class: clickable-figure

@@ -8,6 +8,8 @@ U1 is an MSOP-16 with no exposed pad. Q1 and Q2 are TO-263-2. J2 is the external
 
 `drc.rpt` reports 0 violations and 0 unconnected pads. `erc.rpt` reports 0 errors and 0 warnings.
 
+Notebook 12 draws each copper layer on the same axes. Notebook 13 plays the saved placement and routing steps. The live router window was not recorded.
+
 ```{figure} images/01_kicad_schematic.png
 :class: clickable-figure
 

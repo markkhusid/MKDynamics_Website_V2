@@ -70,7 +70,7 @@ def design_checks(p: CircuitParams, kitherm: dict | None = None) -> pd.DataFrame
             watts = thermal.conduction_12v(p)[ref_name]
             tj = thermal.junction_from_tab(watts, src["t_tab"], theta)
             add(f"{ref_name} junction from KiTherm tab", tj, tjmax, "°C",
-                "12_kitherm_mosfets.ipynb",
+                "14_kitherm_mosfets.ipynb",
                 "Tab solid plus datasheet RθJC times the 12 V loss. Not a surge result.")
     frame = pd.DataFrame(rows)
     return frame.sort_values("margin_pct", na_position="first")
