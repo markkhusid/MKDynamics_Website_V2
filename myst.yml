@@ -952,6 +952,10 @@ project:
                     Sections/Finite_Element_Analysis/KiTherm_20A_SMD_Diode/KiTherm_20A_SMD_Diode_thermal.ipynb
                 - file: >-
                     Sections/Finite_Element_Analysis/KiTherm_20A_SMD_Diode/HOWTO_KiTherm_diode_thermal.md
+            - file: >-
+                Sections/Finite_Element_Analysis/KiTherm_STPSC10H065B_DPAK_6A/stpsc10h065b_6a.md
+            - file: >-
+                Sections/Finite_Element_Analysis/KiTherm_STPSC10H065B_DPAK_4x_6A/stpsc10h065b_4x_6a.md
     - title: Ham Radio
       children:
         - file: Sections/Ham_Radio/ham_radio__HEAD__.md

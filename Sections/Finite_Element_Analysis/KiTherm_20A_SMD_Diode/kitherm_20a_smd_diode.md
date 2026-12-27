@@ -2,7 +2,7 @@
 
 Created with Grok Build
 
-A Vishay 20TQ045S Schottky diode on a small two-layer board, solved with [KiTherm](https://github.com/samerps/KiTherm) 0.4.0. The run is steady state in still air. KiTherm builds the mesh with Gmsh and solves the temperature with its own solver.
+A Vishay 20TQ045S Schottky diode on a small two-layer board, solved with [KiTherm](https://github.com/samerps/KiTherm) 0.4.0. The run is steady state in still air. KiTherm builds the mesh with Gmsh and solves the temperature with its own solver. The same board shape is used again for an [STPSC10H065B-TR at 6 A](../KiTherm_STPSC10H065B_DPAK_6A/stpsc10h065b_6a.md) and for [four of those diodes sharing 6 A](../KiTherm_STPSC10H065B_DPAK_4x_6A/stpsc10h065b_4x_6a.md).
 
 The [notebook](KiTherm_20A_SMD_Diode_thermal.ipynb) holds the saved results and the plots. The [HOWTO](HOWTO_KiTherm_diode_thermal.md) is the same workflow for another diode. The mesh files are not on this site. The notebook was not re-run here.
 

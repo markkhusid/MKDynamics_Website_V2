@@ -1,6 +1,9 @@
 # Website Updates
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
+## 12/27/2026
+- Finite element analysis: two KiTherm studies of an STPSC10H065B-TR SiC diode on the same 50 mm by 40 mm, two-layer board. One DPAK at 6 A dissipates 10.228 W. The package reaches 208.85 °C and the hand junction estimate is 210 °C, above the 175 °C limit. Four DPAKs sharing 6 A dissipate 1.485 W each. The hottest package reaches 104.54 °C and the hand junction estimate is 105.5 °C. These screens are not a hardware qualification.
+
 ## 12/26/2026
 - Electronics, Analog/Digital Designs: an LTC4364-2 surge stopper, 12 V pass-through into 4 Ω and a 92 V surge. The board is 70 mm by 50 mm, four layers, 1.6 mm thick. R9 at 92 V is 0.34 W against a 0.125 W derated limit (FAIL). The 4 Ω fault time is 54 ms, so HGATE turns off before the 150 ms pulse ends (FAIL). Q1 P²t has no FDB33N25 SOA number (GAP). KiTherm in still air at 25 °C puts the Q1 package at 43.5 °C and the Q2 package at 35.2 °C on the baseline mesh, and at 43.6 °C and 35.2 °C on the fine mesh. The 12 V junction estimates pass. That screen is not a hardware qualification.
 - The same study now draws each copper layer, plays the saved routing steps, and puts the temperature map on the same axes as the layout.

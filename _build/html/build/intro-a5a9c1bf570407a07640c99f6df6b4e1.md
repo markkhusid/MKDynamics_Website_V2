@@ -81,7 +81,7 @@ Control Systems
 :::{grid-item-card}
 :link: Sections/Finite_Element_Analysis/finite_element_analysis
 
-Exploring CAELinux for Thermal Analysis
+Exploring FEM for Thermal and Structural Analysis
 ^^^
 ```{image} images/thermal_study.jpg
 :height: 200

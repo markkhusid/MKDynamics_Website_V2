@@ -1,0 +1,86 @@
+{
+ "solver": "sparta",
+ "nodes": 94032,
+ "tets": 466453,
+ "nnz": 1281434,
+ "read_s": 0.04180029989220202,
+ "assemble_s": 1.874177800025791,
+ "solve_s": 3.4741164001170546,
+ "Tmax_C": 104.53908440820481,
+ "fixed_load_W": 0.0,
+ "backend": "gpu",
+ "analyze_s": 0.9909892999567091,
+ "sparta_info": {
+  "n": 94032,
+  "supernodes": 8593,
+  "levels": 26,
+  "front_bytes": 146119512,
+  "max_front": 1187,
+  "large_fronts": 4473,
+  "factor_bytes": 124736752,
+  "upper_bytes": 0,
+  "path": "ldlt",
+  "gpu_bytes": 302033720,
+  "cpu_bytes": 0
+ },
+ "gpu_solves": [
+  {
+   "verdict": "good",
+   "status": "CONVERGED",
+   "corrections": 3,
+   "residual": 5.871783869721804e-11,
+   "est_rel_error": 2.325368352463938e-09,
+   "factor_s": 0.075893184,
+   "equilibrate": false,
+   "warnings": []
+  },
+  {
+   "verdict": "good",
+   "status": "CONVERGED",
+   "corrections": 3,
+   "residual": 5.819881836771082e-11,
+   "est_rel_error": 1.241196973924411e-09,
+   "factor_s": 0.059270464,
+   "equilibrate": false,
+   "warnings": []
+  },
+  {
+   "verdict": "good",
+   "status": "CONVERGED",
+   "corrections": 3,
+   "residual": 5.392576467624074e-11,
+   "est_rel_error": 1.2703265396492913e-09,
+   "factor_s": 0.059747456000000004,
+   "equilibrate": false,
+   "warnings": []
+  },
+  {
+   "verdict": "good",
+   "status": "CONVERGED",
+   "corrections": 3,
+   "residual": 5.4735328680764747e-11,
+   "est_rel_error": 1.229847971236352e-09,
+   "factor_s": 0.060767296000000005,
+   "equilibrate": false,
+   "warnings": []
+  },
+  {
+   "verdict": "good",
+   "status": "CONVERGED",
+   "corrections": 3,
+   "residual": 6.423184554135987e-13,
+   "est_rel_error": 1.3720005759773176e-09,
+   "factor_s": 0.06900518400000001,
+   "equilibrate": false,
+   "warnings": []
+  }
+ ],
+ "linear_s": [
+  1.4798103000503033,
+  0.25627569993957877,
+  0.22413109987974167,
+  0.2588740000501275,
+  0.3059767000377178
+ ],
+ "write_s": 1.92341240006499
+}

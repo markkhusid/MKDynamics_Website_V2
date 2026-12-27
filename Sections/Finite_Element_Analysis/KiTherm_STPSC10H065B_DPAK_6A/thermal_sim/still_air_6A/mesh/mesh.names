@@ -1,0 +1,20 @@
+! ----- names for bodies -----
+$ via_1 = 1
+$ cu_B_Cu = 2
+$ cu_F_Cu = 3
+$ att_D1 = 4
+$ diel_dielectric_1 = 5
+$ src_D1_s1 = 6
+$ src_D1_s5 = 7
+$ src_D1_s4 = 8
+$ src_D1_s3 = 9
+$ src_D1_s2 = 10
+! ----- names for boundaries -----
+$ bottom_bare = 1
+$ bottom_cu = 2
+$ edges = 3
+$ src_D1_sides = 4
+$ src_D1_top = 5
+$ top_bare = 6
+$ top_cu = 7
+$ top_bare_open = 8

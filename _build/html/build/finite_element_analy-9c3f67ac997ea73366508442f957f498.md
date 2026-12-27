@@ -52,6 +52,26 @@ PCB trace current and Joule heating
 ```
 :::
 :::{grid-item-card}
+:link: KiTherm_STPSC10H065B_DPAK_6A/stpsc10h065b_6a.md
+
+STPSC10H065B DPAK at 6 A
+^^^
+```{image} KiTherm_STPSC10H065B_DPAK_6A/figures/temperature_top_bottom.png
+:height: 200
+:align: center
+```
+:::
+:::{grid-item-card}
+:link: KiTherm_STPSC10H065B_DPAK_4x_6A/stpsc10h065b_4x_6a.md
+
+Four STPSC10H065B DPAKs sharing 6 A
+^^^
+```{image} KiTherm_STPSC10H065B_DPAK_4x_6A/figures/temperature_top_bottom.png
+:height: 200
+:align: center
+```
+:::
+:::{grid-item-card}
 :link: ../Electronics/Analog_and_Digital/Surge_Stopper/14_kitherm_mosfets
 
 LTC4364-2 MOSFETs, 12 V conduction

@@ -1,0 +1,8 @@
+51918 nodes, 245356 tets, 43484 boundary faces, 0 fixed nodes, 689952 nonzeros; solver sparta
+  radiation Newton 1: max change 2.082e+02 K
+  radiation Newton 2: max change 2.348e+01 K
+  radiation Newton 3: max change 1.020e+00 K
+  radiation Newton 4: max change 1.964e-03 K
+  radiation Newton 5: max change 7.452e-09 K
+  SPARTA backend: gpu; GPU refinement: CONVERGED, 3 correction(s), residual 1.8e-11
+  solver sparta, nodes 51918, tets 245356, nnz 689952, read_s 0.0163, assemble_s 0.827, solve_s 1.94, Tmax_C 209, fixed_load_W 0, backend gpu, analyze_s 0.523, write_s 0.94
