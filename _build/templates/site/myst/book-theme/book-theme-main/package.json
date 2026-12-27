@@ -17,6 +17,7 @@
     "morgan": "^1.12.1"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
     "turbo-stream": "3.2.1"
   },
   "engines": {
