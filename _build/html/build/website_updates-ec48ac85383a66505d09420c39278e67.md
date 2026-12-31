@@ -1,6 +1,9 @@
 # Website Updates
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
+## 12/30/2026
+- Home, Electronics, and About Me: each page links to [Power-IC Tracker](https://powerictracker.com), a directory and newsletter of newly launched power ICs.
+
 ## 12/27/2026
 - Finite element analysis: two KiTherm studies of an STPSC10H065B-TR SiC diode on the same 50 mm by 40 mm, two-layer board. One DPAK at 6 A dissipates 10.228 W. The package reaches 208.85 °C and the hand junction estimate is 210 °C, above the 175 °C limit. Four DPAKs sharing 6 A dissipate 1.485 W each. The hottest package reaches 104.54 °C and the hand junction estimate is 105.5 °C. These screens are not a hardware qualification.
 
