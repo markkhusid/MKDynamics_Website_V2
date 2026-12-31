@@ -10,7 +10,7 @@
 Mark_Khusid.jpg
 ```
 <br>
-Mark Khusid is an electrical engineer in the aerospace industry and a graduate student at Arizona State University.  He has a Bachelor of Science in Electrical Engineering and Computer Engineering from Polytechnic University in Brooklyn, N.Y., as well as a Master of Computer Science (Cybersecurity) from Arizona State University.  He has worked in the aerospace industry for over 11 years and is a licensed amateur radio operator (Extra Class).
+Mark Khusid is an electrical engineer in the aerospace industry.  He is currently pursuing a master's degree in electrical engineering from Arizona State University.  He has a Bachelor of Science in Electrical Engineering and Computer Engineering from Polytechnic University in Brooklyn, N.Y., as well as a Master of Computer Science (Cybersecurity) from Arizona State University.  He has worked in the aerospace industry for over 11 years and is a licensed amateur radio operator (Extra Class).  He holds a third-degree black belt in Tae Kwon Do and a second-degree black belt in Krav Maga.
 <br><br>
 
 ::::{grid} 2 2 2 2
