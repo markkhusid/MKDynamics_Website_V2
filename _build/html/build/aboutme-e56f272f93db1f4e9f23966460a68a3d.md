@@ -47,6 +47,10 @@ https://www.linkedin.com/in/mark-khusid-6916a847/
 
 [Link to my page at QRZ.com](http://www.qrz.com/db/AC2LH)
 
+## Power-IC Tracker
+
+[Power-IC Tracker](https://powerictracker.com): a directory and newsletter of newly launched power ICs.
+
 ## Scientific Papers
 
 ### SPIE
