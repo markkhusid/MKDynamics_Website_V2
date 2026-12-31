@@ -1,6 +1,8 @@
 # Electronics
 
-In this section, we will discussing and experimenting with various electronics projects. The projects will range from simple to complex and will include both hardware and software components. 
+In this section, we will discussing and experimenting with various electronics projects. The projects will range from simple to complex and will include both hardware and software components.
+
+[Power-IC Tracker](https://powerictracker.com): a directory and newsletter of newly launched power ICs.
 
 ::::{grid} 2 2 2 2
 

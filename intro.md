@@ -6,6 +6,8 @@ Additionally, I am a licensed HAM radio operator and enjoy experimenting with an
 
 As of 12/20/2025, I have converted the website to Jupyter Book Version 2 from Version 1.  Some pages still need updates to the new format, but I think the new capabilities of the new version will make the website more interactive and enjoyable.
 
+[Power-IC Tracker](https://powerictracker.com): a directory and newsletter of newly launched power ICs.
+
 ## Cybersecurity
 ::::{grid} 2 2 2 2
 :::{grid-item-card}
