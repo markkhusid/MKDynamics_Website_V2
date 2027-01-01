@@ -1,0 +1,6 @@
+*.so
+*.mod
+*.o
+build/
+*module.c
+*-f2pywrappers2.f90

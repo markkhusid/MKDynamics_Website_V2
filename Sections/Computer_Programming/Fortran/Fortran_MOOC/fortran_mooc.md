@@ -209,6 +209,19 @@ Algorithms
 Primes, Fibonacci verification, Kaprekar’s routine, coin change, and Towers of Hanoi.
 :::
 
+:::{grid-item-card}
+:link: Section_F2PY__HEAD__.md
+
+f2py
+^^^
+```{image} ../images/prace_mooc.jpg
+:height: 160
+:align: center
+```
+
+Call a Fortran subroutine from Python, and time it against the same loop in Python.
+:::
+
 ::::
 
 For the complete notebook tree, use the left sidebar under **Fortran MOOC**.
@@ -234,3 +247,4 @@ Card photographs are free stock images from [Unsplash](https://unsplash.com) (us
 | Strings & I/O | [Unsplash](https://unsplash.com/photos/044cdead277a) (`photo-1455390582262-044cdead277a`) — writing / text theme | [Unsplash License](https://unsplash.com/license) |
 | Random Numbers & Sampling | [Unsplash](https://unsplash.com/photos/7f61d4dc18c5) (`photo-1526374965328-7f61d4dc18c5`) — digital “matrix” / randomness theme | [Unsplash License](https://unsplash.com/license) |
 | Algorithms | [Unsplash](https://unsplash.com/photos/53e697fedbea) (`photo-1516116216624-53e697fedbea`) — coding / algorithms theme | [Unsplash License](https://unsplash.com/license) |
+| f2py | The section card reuses the PRACE course image already shown on the Fortran page. The notebook cards reuse the Arrays matrix and timing photographs above. | [Unsplash License](https://unsplash.com/license) for those photographs |

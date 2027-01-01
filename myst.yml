@@ -663,6 +663,13 @@ project:
                             Sections/Computer_Programming/Fortran/Fortran_MOOC/Section_Coins_Change.ipynb
                         - file: >-
                             Sections/Computer_Programming/Fortran/Fortran_MOOC/Section_Towers_Of_Hanoi.ipynb
+                    - file: >-
+                        Sections/Computer_Programming/Fortran/Fortran_MOOC/Section_F2PY__HEAD__.md
+                      children:
+                        - file: >-
+                            Sections/Computer_Programming/Fortran/Fortran_MOOC/Section_F2PY_Matrices.ipynb
+                        - file: >-
+                            Sections/Computer_Programming/Fortran/Fortran_MOOC/Section_F2PY_Speed.ipynb
 
                 - file: >-
                     Sections/Computer_Programming/Fortran/Neural_Fortran/neural_fortran__HEAD__.md
