@@ -2,7 +2,7 @@
 This file contains a log of updates made to the MKDynamics website. It is used to track changes, additions, and improvements over time.
 
 ## 01/01/2027
-- Fortran MOOC: a new f2py section. The matrix notebook is adapted from Geert Jan Bex, Fortran for scientific programming (PRACE / FutureLearn), [gjbex/Fortran-MOOC](https://github.com/gjbex/Fortran-MOOC) `source_code/f2py`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). On a 2000 by 2000 matrix the Python loop takes 1.894 s, the Fortran subroutine takes 0.02390 s, and NumPy takes 0.00684 s. An original squared-distance routine on 1000 points takes 0.733 s in Python and 0.00386 s in Fortran. NumPy takes 0.01016 s for that case.
+- Fortran MOOC: a new f2py section. The matrix notebook is adapted from Geert Jan Bex, Fortran for scientific programming (PRACE / FutureLearn), [gjbex/Fortran-MOOC](https://github.com/gjbex/Fortran-MOOC) `source_code/f2py`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The course module is unchanged, and the notebook explains each of its statements. The Python cells and the original distance routine are commented. On a 2000 by 2000 matrix the Python loop takes 1.894 s, the Fortran subroutine takes 0.02390 s, and NumPy takes 0.00684 s. An original squared-distance routine on 1000 points takes 0.733 s in Python and 0.00386 s in Fortran. NumPy takes 0.01016 s for that case.
 
 ## 12/30/2026
 - Home, Electronics, and About Me: each page links to [Power-IC Tracker](https://powerictracker.com), a directory and newsletter of newly launched power ICs.
